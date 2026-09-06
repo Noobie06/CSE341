@@ -83,13 +83,6 @@ Combat Loop
 | `*.asm` | The full game source (single file). |
 | `Battleship_8086_Final_Documentation.docx` | Full technical write-up: data structures, procedure reference, AI algorithm details, test plan. |
 
-## Work division
-
-| Owner | Features | Responsibility |
-|---|---|---|
-| Person 1 | 1–3 | Battlefield, dynamic fleet, ship placement and collision detection |
-| Person 2 | 4–6 | Ship damage/destruction, combat resolution, all AI difficulty algorithms |
-| Person 3 | 7–9 | Attack history, duplicate-shot prevention, game state, victory/defeat, statistics and screen integration |
 
 ## Fleet table
 
